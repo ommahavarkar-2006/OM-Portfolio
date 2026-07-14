@@ -1,0 +1,1 @@
+Pure HTML5 + CSS3 + vanilla JavaScript; fonts from Google Fonts, icons from Font Awesome 6.5.1, live stats from ghchart.rshah.org and github-readme-stats.vercel.app, contact form routed through Formspree.

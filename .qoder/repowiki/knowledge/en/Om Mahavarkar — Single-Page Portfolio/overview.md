@@ -1,0 +1,1 @@
+A single-file, static portfolio website for Om Mahavarkar showcasing his full-stack skills, projects, certifications, education and GitHub activity.

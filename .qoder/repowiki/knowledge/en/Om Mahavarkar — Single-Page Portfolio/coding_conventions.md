@@ -1,0 +1,4 @@
+- Design tokens are declared once in `:root` CSS variables (`--primary`, `--accent`, `--bg`, `--shadow-*`, `--radius`, etc.) and reused everywhere instead of hard-coded values.
+- Sections follow a uniform markup pattern: `.eyebrow` label → `.section-title` heading → optional `.section-sub` paragraph → content grid, with every top-level element carrying a `reveal` class for the shared scroll-in animation.
+- External links use `target="_blank" rel="noopener"` consistently, and interactive surfaces expose `aria-label` attributes for accessibility.
+- Responsive behavior is centralized in two `@media` blocks (≤980px and ≤600px) that progressively collapse grids to single-column rather than per-component overrides.
